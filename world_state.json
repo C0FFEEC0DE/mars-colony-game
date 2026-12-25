@@ -243,6 +243,10 @@
     {
       "time": "2026-12-24T12:59:46.115051",
       "event": "Power teams are balancing the surge while shelters stay sealed: \u26a1 MASSIVE SOLAR FLARE!; Energy +50% for next turn; Take cover from radiation."
+    },
+    {
+      "time": "2026-12-25T12:52:50.442715",
+      "event": "Power teams are balancing the surge while shelters stay sealed: \u26a1 MASSIVE SOLAR FLARE!; Energy +50% for next turn; Take cover from radiation."
     }
   ],
   "market": {
@@ -310,7 +314,7 @@
       "headline": "Radiation monitors spike as the sun lashes the colony",
       "broadcast": "Power teams are balancing the surge while shelters stay sealed: \u26a1 MASSIVE SOLAR FLARE!; Energy +50% for next turn; Take cover from radiation.",
       "source": "fallback",
-      "generated_at": "2026-12-24T12:59:46.115043",
+      "generated_at": "2026-12-25T12:52:50.442707",
       "diagnostics": {
         "provider": "github_models",
         "model": "openai/gpt-4.1-mini",
